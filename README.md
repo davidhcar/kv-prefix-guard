@@ -15,10 +15,10 @@
 - **Built For Modern Applied AI & Context Engineering Stacks:** Multi-turn coding agents (`Claude Code`, `Cursor`, `Windsurf`, `OpenHands`, `SWE-agent`), Model Context Protocol (`MCP`) servers and clients, AI gateways (`LiteLLM`, `OpenRouter`, `Portkey`), and agent orchestration frameworks (`LangGraph`, `LangChain`, `LlamaIndex`, `Vercel AI SDK`, `PydanticAI`, `AutoGen`, `CrewAI`, `DSPy`, `SmolAgents`, `Mastra`).
 - **High-Throughput Cache-Preserving Alternative To:** Retroactive mid-prefix token pruners (`LLMLingua`, `LongLLMLingua`, `Selective Context`), sliding-window chat history truncation, and unnormalized dynamic system prompts that invalidate downstream KV-cache blocks.
 - **Compatible With All 4 Frontier & Open-Weight KV-Cache Protocols:**
-  1. **Explicit Breakpoint Caching (`[Tools] -> [System] -> [Messages]`, $K \le 4$ `cache_control: {"type": "ephemeral"}`):** Anthropic Claude API (including Claude 5.5 Opus / Sonnet and extended thinking blocks).
-  2. **Implicit Block-Aligned Prefix Caching ($\ge 1,024$ tokens in $128$-token blocks):** OpenAI GPT API (including GPT-6, GPT-5, and reasoning series).
-  3. **Isolated System-Context Caching (`systemInstruction` + `contents`):** Google Gemini API (including Gemini 4 and 3.8 series).
-  4. **Radix-Tree Block Hashing (`PagedAttention` / `RadixAttention`, $16$- and $64$-token blocks):** `vLLM` and `SGLang` serving open-weight Meta Llama 4, DeepSeek, and Qwen deployments.
+  1. **Explicit Breakpoint Caching (`[Tools] -> [System] -> [Messages]`, $K \le 4$ `cache_control: {"type": "ephemeral"}`):** Anthropic Claude API (including extended thinking blocks).
+  2. **Implicit Block-Aligned Prefix Caching ($\ge 1,024$ tokens in $128$-token blocks):** OpenAI GPT API (GPT and reasoning series).
+  3. **Isolated System-Context Caching (`systemInstruction` + `contents`):** Google Gemini API (e.g., `gemini-2.5-flash` and `gemini-2.5-flash-lite`).
+  4. **Radix-Tree Block Hashing (`PagedAttention` / `RadixAttention`, $16$- and $64$-token blocks):** `vLLM` and `SGLang` serving open-weight Llama, DeepSeek, and Qwen deployments.
 
 ---
 
@@ -128,7 +128,7 @@ let config = TwoZoneConfig {
     trailing_task_scope: None,
 };
 
-let mut session = KvPrefixGuardSession::new(config, "claude-opus-5-5", 4);
+let mut session = KvPrefixGuardSession::new(config, "claude-sonnet-4-5", 4);
 let (turn_prompt, schedule) = session.prepare_turn(&TurnInput {
     user_message: "Build a cluster KV-cache hit monitor.".to_string(),
     dynamic_output_override: None,

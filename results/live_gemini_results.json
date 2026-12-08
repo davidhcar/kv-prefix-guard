@@ -1,0 +1,1150 @@
+{
+  "timestamp_utc": "2026-12-08T18:04:21Z",
+  "provider": "Google Gemini API (v1beta streamGenerateContent?alt=sse)",
+  "model": "gemini-2.5-flash",
+  "native_kpg": true,
+  "n_trials": 3,
+  "turns_per_session": 6,
+  "pipelines": {
+    "uncompressed_append_only": {
+      "trials": [
+        {
+          "trial": 1,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 8895.54,
+              "total_ms": 9036.96,
+              "prompt_tokens": 4201,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface LatencyMetric {\n  id: string;\n  endpoint: string;\n  latencyMs: number;\n  timestamp: number;\n  status: 'healthy' | 'degraded' | 'critical';\n}\n\nexport function calculatePercentile(lat",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 4142.09,
+              "total_ms": 4316.84,
+              "prompt_tokens": 8036,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html>\n<head><title>Simulation Suite v1</title></head>\n<body>\n  <img id=\"brand-1\" src=\"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 14532.27,
+              "total_ms": 14697.84,
+              "prompt_tokens": 10645,
+              "cached_tokens": 6113,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface SchedulerTask {\n  id: string;\n  priority: number;\n  payloadSize: number;\n  timestamp: number;\n}\n\nexport interface SchedulerMetrics {\n  activeWorkers: number;\n  queueDepth: number;\n  averageLatencyMs",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 8570.56,
+              "total_ms": 8716.85,
+              "prompt_tokens": 13401,
+              "cached_tokens": 10193,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Interactive Latency Monitor & Simulation Suite</title>\n  <style>\n    body { font-family: system-ui,",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 5204.85,
+              "total_ms": 5334.52,
+              "prompt_tokens": 16851,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```mermaid\nflowchart TD\n  subgraph ClusterStage2\n    Gateway2[Ingress Controller] --> CacheRouter2[Radix Cache Coordinator]\n    CacheRouter2 --> WorkerPool2[GPU Prefill Workers]\n    CacheRouter2 -.->|Failover Path| Backup",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 17202.18,
+              "total_ms": 17580.65,
+              "prompt_tokens": 19661,
+              "cached_tokens": 0,
+              "output_tokens": 156,
+              "response_text": "```typescript\nimport { ShardConfig3 } from './scheduler';\n\nexport function wireDiagnosticHook(cfg: ShardConfig3): boolean {\n  const btn = document.getElementById('action-btn-1') as HTMLButtonElement | null;\n  if (!btn) return false;\n  \n  let invoked = false;\n  btn.addEventListener('click', () => {\n    invoked = true;\n    const localDampingEps_1 = 1e-4;\n    (window as any).simulationState1 = (window as any).simulationState1 || { step: 1 };\n    (window as any).simulationState1.step += 1 + localDampingEps_1;",
+              "turn": 6,
+              "edit_ok": false,
+              "matched_contracts": 3,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 68594,
+            "total_cached_tokens": 16306,
+            "live_cache_hit_rate_pct": 23.8,
+            "median_ttft_ms": 8570.6,
+            "mean_ttft_ms": 9930.4,
+            "billed_units_alpha_025": 56364.5,
+            "billed_units_alpha_010": 53918.6,
+            "turn6_edit_ok": false,
+            "turn6_contracts_matched": 3
+          }
+        },
+        {
+          "trial": 2,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 4573.09,
+              "total_ms": 4647.07,
+              "prompt_tokens": 4201,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface LatencyMetric {\n  id: string;\n  endpoint: string;\n  latencyMs: number;\n  status: 'healthy' | 'degraded' | 'critical';\n  timestamp: number;\n}\n\nexport interface MonitorState {",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 9018.17,
+              "total_ms": 9187.75,
+              "prompt_tokens": 7971,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html>\n<head>\n  <title>Simulation Suite v1</title>\n  <script src=\"https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js\"></script>\n</head>",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 2357.81,
+              "total_ms": 2503.74,
+              "prompt_tokens": 10580,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface SchedulerJob {\n  id: string;\n  payloadSize: number;\n  priority: number;\n  deadlineMs: number;\n}\n\nexport interface SchedulerMetrics {\n  activeJobs: number;\n  throughputPerSec: number;\n  p",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 2926.63,
+              "total_ms": 3038.6,
+              "prompt_tokens": 13336,
+              "cached_tokens": 6116,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Telemetry Dashboard II</title>\n  <style>\n    body { background: #0b0f19; color:",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 2184.09,
+              "total_ms": 2396.33,
+              "prompt_tokens": 17243,
+              "cached_tokens": 10199,
+              "output_tokens": 60,
+              "response_text": "```mermaid\nflowchart TD\n  subgraph FailoverCluster\n    PrimaryGateway[Primary Ingress Gateway] --> StandbyGateway[Standby Edge Router]\n    PrimaryGateway -->|Active Health Check| HealthDaemon[Distributed Heartbeat Daemon]\n    HealthDaemon -->|Failover Trigger",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 2981.83,
+              "total_ms": 3145.24,
+              "prompt_tokens": 20053,
+              "cached_tokens": 16321,
+              "output_tokens": 83,
+              "response_text": "```typescript\nexport function wireDiagnosticHook(cfg: ShardConfig3): void {\n  const btn = document.getElementById('action-btn-1');\n  if (btn) {\n    btn.click();\n    const currentState = (window as any).simulationState1;\n    console.log(\"Telemetry check:\", cfg.shardId, currentState);\n  }\n}\n```",
+              "turn": 6,
+              "edit_ok": false,
+              "matched_contracts": 3,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 69183,
+            "total_cached_tokens": 32636,
+            "live_cache_hit_rate_pct": 47.2,
+            "median_ttft_ms": 2926.6,
+            "mean_ttft_ms": 3893.7,
+            "billed_units_alpha_025": 44706.0,
+            "billed_units_alpha_010": 39810.6,
+            "turn6_edit_ok": false,
+            "turn6_contracts_matched": 3
+          }
+        },
+        {
+          "trial": 3,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 5002.49,
+              "total_ms": 5137.28,
+              "prompt_tokens": 4201,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface LatencyMetric {\n  id: string;\n  endpoint: string;\n  p50: number;\n  p95: number;\n  p99: number;\n  status: 'healthy' | 'degraded' | 'critical",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 3326.06,
+              "total_ms": 3688.56,
+              "prompt_tokens": 7761,
+              "cached_tokens": 0,
+              "output_tokens": 9,
+              "response_text": "```html\n<div class=\"card bg",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 11792.84,
+              "total_ms": 11922.65,
+              "prompt_tokens": 10370,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface LatencyTask {\n  id: string;\n  payloadSize: number;\n  priority: number;\n}\n\nexport interface SchedulerMetrics {\n  activeWorkers: number;\n  queueDepth: number;\n  p99LatencyMs: number;",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 23744.86,
+              "total_ms": 23860.17,
+              "prompt_tokens": 13126,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Secondary Telemetry Dashboard</title>\n  <style>\n    body { background: #0b0f19; color",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 15495.43,
+              "total_ms": 15638.89,
+              "prompt_tokens": 16537,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```mermaid\nflowchart TD\n  subgraph ClusterStage2\n    Gateway2[Ingress Controller] --> CacheRouter2[Radix Cache Coordinator]\n    CacheRouter2 --> WorkerPool2[GPU Prefill Workers]\n    CacheRouter2 --> FailoverRouter2[Secondary Fail",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 3978.38,
+              "total_ms": 4236.5,
+              "prompt_tokens": 19347,
+              "cached_tokens": 6119,
+              "output_tokens": 120,
+              "response_text": "```typescript\nexport function wireDiagnosticHook(cfg: ShardConfig3): { success: boolean; stepValue: number } {\n  const btn = document.getElementById('action-btn-1') as HTMLButtonElement | null;\n  if (!btn) return { success: false, stepValue: 0 };\n  btn.click();\n  const stateVal = (window as any).simulationState1 ? (window as any).simulationState1.step : 1;\n  return { success: true, stepValue: stateVal };\n}\n```",
+              "turn": 6,
+              "edit_ok": false,
+              "matched_contracts": 3,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 67141,
+            "total_cached_tokens": 6119,
+            "live_cache_hit_rate_pct": 9.1,
+            "median_ttft_ms": 11792.8,
+            "mean_ttft_ms": 11667.5,
+            "billed_units_alpha_025": 62551.8,
+            "billed_units_alpha_010": 61633.9,
+            "turn6_edit_ok": false,
+            "turn6_contracts_matched": 3
+          }
+        }
+      ],
+      "aggregate": {
+        "mean_prompt_tokens": 68306.0,
+        "mean_cached_tokens": 18353.7,
+        "live_cache_hit_rate_pct": 26.9,
+        "median_ttft_ms": 5204.9,
+        "mean_ttft_ms": 8497.2,
+        "std_ttft_ms": 6658.9,
+        "mean_billed_alpha_025": 54540.8,
+        "mean_billed_alpha_010": 51787.7,
+        "turn6_edit_pass_rate": "0/3",
+        "turn6_contract_recall_pct": 75.0,
+        "relative_billed_cost_pct_alpha_025": 100.0,
+        "relative_billed_cost_pct_alpha_010": 100.0
+      }
+    },
+    "naive_dynamic": {
+      "trials": [
+        {
+          "trial": 1,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 1982.04,
+              "total_ms": 2085.14,
+              "prompt_tokens": 5066,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\" class=\"dark\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 11077.53,
+              "total_ms": 11205.41,
+              "prompt_tokens": 8901,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html>\n<head><title>Simulation Suite v1 - Topology</title></head>\n<body>\n  <img id=\"brand-1\" src=\"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 20466.78,
+              "total_ms": 21555.03,
+              "prompt_tokens": 11510,
+              "cached_tokens": 0,
+              "output_tokens": 76,
+              "response_text": "```typescript\nexport interface SchedulerTask {\n  id: string;\n  priority: number;\n  payload: Record<string, unknown>;\n}\n\nexport interface SchedulerMetrics {\n  activeWorkers: number;\n  queueDepth: number;\n  p99LatencyMs: number;\n}\n\nexport function executeSchedulerSync(\n  tasks: Scheduler",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 7482.09,
+              "total_ms": 7609.6,
+              "prompt_tokens": 14266,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Latency Monitor Dashboard #2</title>\n  <style>\n    body { background: #0b0f19;",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 9929.27,
+              "total_ms": 10067.51,
+              "prompt_tokens": 17716,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```mermaid\nflowchart TD\n  subgraph ClusterStage2\n    Gateway2[Ingress Controller] --> CacheRouter2[Radix Cache Coordinator]\n    CacheRouter2 --> WorkerPool2[GPU Prefill Workers]\n    CacheRouter2 -.->|Backup / Failover Route",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 16782.25,
+              "total_ms": 17033.7,
+              "prompt_tokens": 20526,
+              "cached_tokens": 0,
+              "output_tokens": 127,
+              "response_text": "```typescript\nexport function wireDiagnosticHook(cfg: ShardConfig3): { step: number; active: boolean; triggered: boolean } {\n  const btn = document.getElementById('action-btn-1') as HTMLButtonElement | null;\n  let triggered = false;\n  if (btn) {\n    btn.click();\n    triggered = true;\n  }\n  const state = (window as any).simulationState1 || { step: 1, active: true };\n  return { step: state.step, active: state.active, triggered };\n}\n```",
+              "turn": 6,
+              "edit_ok": false,
+              "matched_contracts": 3,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 72919,
+            "total_cached_tokens": 0,
+            "live_cache_hit_rate_pct": 0.0,
+            "median_ttft_ms": 11077.5,
+            "mean_ttft_ms": 13147.6,
+            "billed_units_alpha_025": 72919.0,
+            "billed_units_alpha_010": 72919.0,
+            "turn6_edit_ok": false,
+            "turn6_contracts_matched": 3
+          }
+        },
+        {
+          "trial": 2,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 1255.47,
+              "total_ms": 1414.18,
+              "prompt_tokens": 5066,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\" class=\"dark\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 5390.38,
+              "total_ms": 5511.69,
+              "prompt_tokens": 8836,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html>\n<head><title>Simulation Suite v1</title></head>\n<body>\n  <img id=\"brand-1\" src=\"data:image/png;base64,AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 8175.15,
+              "total_ms": 8356.63,
+              "prompt_tokens": 11445,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface LatencyTask {\n  id: string;\n  payloadSize: number;\n  timeoutMs: number;\n  traceParent: string;\n}\n\nexport interface SchedulerResult {\n  taskId: string;\n  latencyNs: number;\n  success",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 834.69,
+              "total_ms": 929.18,
+              "prompt_tokens": 14201,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Telemetry Dashboard II</title>\n  <style>\n    body { background: #090d16; color:",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 4821.45,
+              "total_ms": 4970.36,
+              "prompt_tokens": 18108,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```mermaid\nflowchart TD\n  subgraph ClusterStage2\n    Gateway2[Ingress Controller] --> CacheRouter2[Radix Cache Coordinator]\n    CacheRouter2 --> WorkerPool2[GPU Prefill Workers]\n    CacheRouter2 -.->|Failover Heartbeat|",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 3712.42,
+              "total_ms": 3919.65,
+              "prompt_tokens": 20918,
+              "cached_tokens": 0,
+              "output_tokens": 85,
+              "response_text": "```typescript\nexport function wireDiagnosticHook(cfg: ShardConfig3): void {\n  const btn = document.getElementById('action-btn-1');\n  if (btn) {\n    btn.click();\n  }\n  const stateVal = (window as any).simulationState1;\n  console.log('Telemetry state:', stateVal, cfg.shardId);\n}\n```",
+              "turn": 6,
+              "edit_ok": false,
+              "matched_contracts": 3,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 73508,
+            "total_cached_tokens": 0,
+            "live_cache_hit_rate_pct": 0.0,
+            "median_ttft_ms": 4821.4,
+            "mean_ttft_ms": 4586.8,
+            "billed_units_alpha_025": 73508.0,
+            "billed_units_alpha_010": 73508.0,
+            "turn6_edit_ok": false,
+            "turn6_contracts_matched": 3
+          }
+        },
+        {
+          "trial": 3,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 4822.4,
+              "total_ms": 4959.47,
+              "prompt_tokens": 5066,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\" class=\"dark\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 6476.4,
+              "total_ms": 6618.71,
+              "prompt_tokens": 8626,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html>\n<head>\n  <title>Interactive Latency Monitor & Topology</title>\n  <script src=\"https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js\"></script>\n  <script>",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 22053.67,
+              "total_ms": 22246.83,
+              "prompt_tokens": 11235,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface SchedulerTask {\n  id: string;\n  payloadSize: number;\n  priority: number;\n  deadlineMs: number;\n}\n\nexport interface SchedulerMetrics {\n  activeWorkers: number;\n  queuedTasks: number;\n  avgLatency",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 9087.05,
+              "total_ms": 11010.75,
+              "prompt_tokens": 13991,
+              "cached_tokens": 0,
+              "output_tokens": 70,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Latency Monitor & Telemetry Dashboard #2</title>\n  <style>\n    body { font-family: system-ui, sans-serif; background: #0b",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 3596.71,
+              "total_ms": 3732.27,
+              "prompt_tokens": 17402,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```mermaid\nflowchart TD\n  subgraph ClusterStage2\n    Gateway2[Ingress Controller] --> CacheRouter2[Radix Cache Coordinator]\n    CacheRouter2 --> WorkerPool2[GPU Prefill Workers]\n    CacheRouter2 --> FailoverRouter2[Secondary Fail",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 595.14,
+              "total_ms": 888.04,
+              "prompt_tokens": 20212,
+              "cached_tokens": 0,
+              "output_tokens": 127,
+              "response_text": "```typescript\nexport function wireDiagnosticHook(cfg: ShardConfig3): { step: number; active: boolean; triggered: boolean } {\n  const btn = document.getElementById('action-btn-1') as HTMLButtonElement | null;\n  let triggered = false;\n  if (btn) {\n    btn.click();\n    triggered = true;\n  }\n  const state = (window as any).simulationState1 || { step: 1, active: true };\n  return { step: state.step, active: state.active, triggered };\n}\n```",
+              "turn": 6,
+              "edit_ok": false,
+              "matched_contracts": 3,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 71466,
+            "total_cached_tokens": 0,
+            "live_cache_hit_rate_pct": 0.0,
+            "median_ttft_ms": 6476.4,
+            "mean_ttft_ms": 8361.8,
+            "billed_units_alpha_025": 71466.0,
+            "billed_units_alpha_010": 71466.0,
+            "turn6_edit_ok": false,
+            "turn6_contracts_matched": 3
+          }
+        }
+      ],
+      "aggregate": {
+        "mean_prompt_tokens": 72631.0,
+        "mean_cached_tokens": 0.0,
+        "live_cache_hit_rate_pct": 0.0,
+        "median_ttft_ms": 7482.1,
+        "mean_ttft_ms": 8698.7,
+        "std_ttft_ms": 6549.7,
+        "mean_billed_alpha_025": 72631.0,
+        "mean_billed_alpha_010": 72631.0,
+        "turn6_edit_pass_rate": "0/3",
+        "turn6_contract_recall_pct": 75.0,
+        "relative_billed_cost_pct_alpha_025": 133.2,
+        "relative_billed_cost_pct_alpha_010": 140.2
+      }
+    },
+    "llmlingua_midprefix": {
+      "trials": [
+        {
+          "trial": 1,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 19228.34,
+              "total_ms": 19403.29,
+              "prompt_tokens": 4202,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface LatencyMetric {\n  id: string;\n  endpoint: string;\n  latencyMs: number;\n  status: 'healthy' | 'degraded' | 'critical';\n  timestamp: number;\n}\n\nexport interface MonitorState {",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 3783.09,
+              "total_ms": 4002.11,
+              "prompt_tokens": 6945,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```mermaid\ngraph TD\n    A[Client UI] -->|HTTP / WebSocket| B[API Gateway]\n    B --> C[Latency Collector Service]\n    C --> D[(TimescaleDB Metrics)]\n    C --> E[Anomaly Detector]\n    E --> F[Alert",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 2312.5,
+              "total_ms": 2465.25,
+              "prompt_tokens": 8031,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface SchedulerState {\n  step: number;\n  active: boolean;\n}\n\nexport function handleActionStep1(evt: MouseEvent): void {\n  const localDampingEps_1 = 1e-4;\n  (window as any",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 2010.76,
+              "total_ms": 2099.59,
+              "prompt_tokens": 9598,
+              "cached_tokens": 4070,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html>\n<head><title>Telemetry Dashboard 4</title></head>\n<body>\n<div id=\"telemetry-panel-4\">\n  <canvas id=\"metrics-canvas-4\"></canvas>\n  <button id=\"refresh-",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 5899.82,
+              "total_ms": 5984.15,
+              "prompt_tokens": 12099,
+              "cached_tokens": 4072,
+              "output_tokens": 60,
+              "response_text": "```mermaid\nflowchart TD\n    subgraph ClusterStage2\n        Gateway2 --> IngressController\n        IngressController --> RadixCacheCoordinator\n        RadixCacheCoordinator --> CacheRouter2\n        CacheRouter2 --> WorkerPool2\n        WorkerPool2 --> GPU_Prefill",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 2212.29,
+              "total_ms": 2374.93,
+              "prompt_tokens": 13604,
+              "cached_tokens": 4072,
+              "output_tokens": 79,
+              "response_text": "```typescript\nexport function wireDiagnosticHook(cfg: ShardConfig3): void {\n  const btn = document.getElementById('action-btn-1');\n  if (btn) {\n    btn.addEventListener('click', handleActionStep1);\n  }\n  const currentState = simulationState1;\n  void currentState;\n  void cfg;\n}\n```",
+              "turn": 6,
+              "edit_ok": true,
+              "matched_contracts": 4,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 50277,
+            "total_cached_tokens": 12214,
+            "live_cache_hit_rate_pct": 24.3,
+            "median_ttft_ms": 2312.5,
+            "mean_ttft_ms": 3243.7,
+            "billed_units_alpha_025": 41116.5,
+            "billed_units_alpha_010": 39284.4,
+            "turn6_edit_ok": true,
+            "turn6_contracts_matched": 4
+          }
+        },
+        {
+          "trial": 2,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 6570.58,
+              "total_ms": 6715.03,
+              "prompt_tokens": 4202,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Interactive Latency Monitor</title>\n    <style>\n        body { font-family: monospace; background: #11",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 2975.93,
+              "total_ms": 3175.01,
+              "prompt_tokens": 7044,
+              "cached_tokens": 4069,
+              "output_tokens": 60,
+              "response_text": "```html\n<div class=\"card p-4 mt-4\">\n  <h3 class=\"text-lg font-semibold mb-2\">Service Latency Topology</h3>\n  <pre class=\"mermaid\">\n  graph TD\n    Client[Client Browser / SDK] -->|",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 1136.39,
+              "total_ms": 1292.87,
+              "prompt_tokens": 8129,
+              "cached_tokens": 4069,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface SchedulerTask {\n  id: string;\n  priority: number;\n  payload: Record<string, unknown>;\n}\n\nexport function executeSchedulerTask(task: SchedulerTask): boolean {\n  const localDampingEps_1 = 1e",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 5127.37,
+              "total_ms": 5282.56,
+              "prompt_tokens": 9692,
+              "cached_tokens": 4070,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html>\n<head><title>Telemetry Dashboard 2</title></head>\n<body>\n<div id=\"dashboard-container-2\">\n  <canvas id=\"telemetry-canvas-2\"></canvas>\n  <button id=\"refresh-",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 13671.7,
+              "total_ms": 14423.71,
+              "prompt_tokens": 12155,
+              "cached_tokens": 0,
+              "output_tokens": 16,
+              "response_text": "```mermaid\nflowchart TD\n  subgraph ClusterStage2\n    Gateway",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 3482.77,
+              "total_ms": 3662.77,
+              "prompt_tokens": 13668,
+              "cached_tokens": 0,
+              "output_tokens": 79,
+              "response_text": "```typescript\nexport function wireDiagnosticHook(cfg: ShardConfig3): void {\n  const btn = document.getElementById('action-btn-1');\n  if (btn) {\n    btn.addEventListener('click', handleActionStep1);\n  }\n  const currentState = simulationState1;\n  void currentState;\n  void cfg;\n}\n```",
+              "turn": 6,
+              "edit_ok": true,
+              "matched_contracts": 4,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 50688,
+            "total_cached_tokens": 12208,
+            "live_cache_hit_rate_pct": 24.1,
+            "median_ttft_ms": 3482.8,
+            "mean_ttft_ms": 5278.8,
+            "billed_units_alpha_025": 41532.0,
+            "billed_units_alpha_010": 39700.8,
+            "turn6_edit_ok": true,
+            "turn6_contracts_matched": 4
+          }
+        },
+        {
+          "trial": 3,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 9317.92,
+              "total_ms": 9470.47,
+              "prompt_tokens": 4202,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\" class=\"dark\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 13408.76,
+              "total_ms": 13655.89,
+              "prompt_tokens": 6885,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<div class=\"card p-4 mt-4 bg-slate-900 border border-slate-800 rounded-xl\">\n  <h3 class=\"text-sm font-semibold text-slate-300 mb-3\">Global Edge Service",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 8918.39,
+              "total_ms": 9067.01,
+              "prompt_tokens": 7975,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface LatencyTask {\n  id: string;\n  weight: number;\n  trace_parent: string;\n}\n\nexport function executeLatencyScheduler(tasks: LatencyTask[]): number {\n  let totalWeight = 0;\n  for (",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 13763.06,
+              "total_ms": 13886.02,
+              "prompt_tokens": 9534,
+              "cached_tokens": 4069,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Latency Monitor Telemetry Dashboard</title>\n  <style>\n    body { font-family: sans-serif; background:",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 579.42,
+              "total_ms": 734.27,
+              "prompt_tokens": 11688,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```mermaid\nflowchart TD\n    subgraph ClusterStage2\n        Gateway2 --> IngressController\n        IngressController --> RadixCacheCoordinator\n        RadixCacheCoordinator --> CacheRouter2\n        CacheRouter2 --> WorkerPool2\n        WorkerPool2 --> GPU_Prefill",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 2520.4,
+              "total_ms": 2649.29,
+              "prompt_tokens": 13200,
+              "cached_tokens": 4072,
+              "output_tokens": 63,
+              "response_text": "```typescript\nexport function wireDiagnosticHook(cfg: ShardConfig3): void {\n  const btn = document.getElementById('action-btn-1');\n  if (btn) {\n    btn.click();\n    console.log(simulationState1);\n  }\n}\n```",
+              "turn": 6,
+              "edit_ok": false,
+              "matched_contracts": 3,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 49282,
+            "total_cached_tokens": 8141,
+            "live_cache_hit_rate_pct": 16.5,
+            "median_ttft_ms": 8918.4,
+            "mean_ttft_ms": 7838.0,
+            "billed_units_alpha_025": 43176.2,
+            "billed_units_alpha_010": 41955.1,
+            "turn6_edit_ok": false,
+            "turn6_contracts_matched": 3
+          }
+        }
+      ],
+      "aggregate": {
+        "mean_prompt_tokens": 50082.3,
+        "mean_cached_tokens": 10854.3,
+        "live_cache_hit_rate_pct": 21.7,
+        "median_ttft_ms": 3482.8,
+        "mean_ttft_ms": 5453.5,
+        "std_ttft_ms": 4692.1,
+        "mean_billed_alpha_025": 41941.6,
+        "mean_billed_alpha_010": 40313.4,
+        "turn6_edit_pass_rate": "2/3",
+        "turn6_contract_recall_pct": 91.7,
+        "relative_billed_cost_pct_alpha_025": 76.9,
+        "relative_billed_cost_pct_alpha_010": 77.8
+      }
+    },
+    "kv_prefix_guard": {
+      "trials": [
+        {
+          "trial": 1,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 7999.52,
+              "total_ms": 8138.74,
+              "prompt_tokens": 4200,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Interactive Latency Monitor</title>\n    <style>\n        body { font-family: monospace; background: #11",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 6104.41,
+              "total_ms": 6304.0,
+              "prompt_tokens": 4449,
+              "cached_tokens": 2027,
+              "output_tokens": 60,
+              "response_text": "```html\n<div class=\"card p-4 bg-slate-900 border border-slate-800 text-slate-100\">\n  <div id=\"brand-1\" class=\"text-xl font-bold mb-4\">Enterprise Latency Monitor",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 753.06,
+              "total_ms": 912.37,
+              "prompt_tokens": 4775,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\n/**\n * [TYPESCRIPT SCHEDULER MODULE: kv_prefix_guard_trial1_1796752188]\n * Preserves exact DOM #id selectors, state variable names, exported interfaces, and method signatures.\n */\n\nexport",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 14500.88,
+              "total_ms": 14637.67,
+              "prompt_tokens": 4874,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!-- [RELATIONAL ARTIFACT BLUEPRINT: \"Telemetry Suite v2\"]\nArchitecture & Stack: HTML5 + SVG + Realtime Metrics Grid\nNodes:\n  * DOM Elements: #brand-1 | #action-btn-1 | #vec-1 | #",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 6397.77,
+              "total_ms": 6504.73,
+              "prompt_tokens": 5124,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```mermaid\n%% [SEMANTIC DIAGRAM BLUEPRINT: flowchart TD]\nSubgraphs: ClusterStage2, FailoverCluster2\nEntities: Gateway2, CacheRouter2, WorkerPool2, ShardNode_2_0, ShardNode_2_1, ShardNode",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 19041.12,
+              "total_ms": 19286.75,
+              "prompt_tokens": 5277,
+              "cached_tokens": 0,
+              "output_tokens": 119,
+              "response_text": "```typescript\nexport function wireDiagnosticHook(cfg: ShardConfig3): boolean {\n  const btn = document.getElementById('action-btn-1');\n  if (!btn) return false;\n  btn.addEventListener('click', (evt) => {\n    if (typeof (window as any).handleActionStep1 === 'function') {\n      (window as any).handleActionStep1(evt);\n    }\n  });\n  const currentState = (window as any).simulationState1;\n  return currentState !== undefined;\n}\n```",
+              "turn": 6,
+              "edit_ok": true,
+              "matched_contracts": 4,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 24499,
+            "total_cached_tokens": 2027,
+            "live_cache_hit_rate_pct": 8.3,
+            "median_ttft_ms": 6397.8,
+            "mean_ttft_ms": 9359.4,
+            "billed_units_alpha_025": 22978.8,
+            "billed_units_alpha_010": 22674.7,
+            "turn6_edit_ok": true,
+            "turn6_contracts_matched": 4
+          }
+        },
+        {
+          "trial": 2,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 1445.68,
+              "total_ms": 1637.81,
+              "prompt_tokens": 4200,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Interactive Latency Monitor</title>\n  <style>\n    body { font-family: monospace; background: #0d",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 5731.97,
+              "total_ms": 5871.63,
+              "prompt_tokens": 4449,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<div class=\"card p-4 mt-4 bg-slate-900 border border-slate-800 rounded-xl text-white\">\n  <h3 id=\"brand-1\" class=\"text-lg font-semibold mb-3 flex items",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 7240.02,
+              "total_ms": 7392.48,
+              "prompt_tokens": 4775,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface ISchedulerTask {\n  id: string;\n  weight: number;\n  trace_parent?: string;\n}\n\nexport interface ISchedulerResult {\n  taskId: string;\n  executionTimeMs: number;\n  status: 'SUCCESS' |",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 9177.87,
+              "total_ms": 9300.61,
+              "prompt_tokens": 4874,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```html\n<div id=\"telemetry-dashboard-2\" class=\"p-4 bg-slate-900 text-slate-100 rounded-lg shadow-xl font-mono\">\n  <div class=\"flex justify-between items-center mb-4 border",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 6825.45,
+              "total_ms": 6960.53,
+              "prompt_tokens": 5124,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```mermaid\n%% [SEMANTIC DIAGRAM BLUEPRINT: flowchart TD]\nSubgraphs: ClusterStage2, FailoverRing2\nEntities: Gateway2, CacheRouter2, WorkerPool2, ShardNode_2_0, ShardNode_2_1, ShardNode",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 7191.34,
+              "total_ms": 7373.44,
+              "prompt_tokens": 5277,
+              "cached_tokens": 2018,
+              "output_tokens": 94,
+              "response_text": "```typescript\nexport function wireDiagnosticHook(cfg: ShardConfig3): void {\n  const btn = document.getElementById('action-btn-1');\n  if (btn) {\n    btn.addEventListener('click', (evt) => handleActionStep1(evt));\n  }\n  const currentState = (window as any).simulationState1;\n  const currentBuffer = (window as any).vertexBuffer1;\n}\n```",
+              "turn": 6,
+              "edit_ok": true,
+              "matched_contracts": 4,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 24499,
+            "total_cached_tokens": 2018,
+            "live_cache_hit_rate_pct": 8.2,
+            "median_ttft_ms": 7191.3,
+            "mean_ttft_ms": 7233.3,
+            "billed_units_alpha_025": 22985.5,
+            "billed_units_alpha_010": 22682.8,
+            "turn6_edit_ok": true,
+            "turn6_contracts_matched": 4
+          }
+        },
+        {
+          "trial": 3,
+          "explicit_cache_used": false,
+          "turns": [
+            {
+              "ttft_ms": 10039.03,
+              "total_ms": 10181.43,
+              "prompt_tokens": 4200,
+              "cached_tokens": 0,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface LatencyMetric {\n  id: string;\n  endpoint: string;\n  p50: number;\n  p95: number;\n  p99: number;\n  timestamp: number;\n}\n\nexport function aggregateLatencyMetrics(",
+              "turn": 1,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 11181.25,
+              "total_ms": 11361.61,
+              "prompt_tokens": 4449,
+              "cached_tokens": 2027,
+              "output_tokens": 60,
+              "response_text": "```html\n<div class=\"card p-4 bg-slate-900 border border-slate-800 text-slate-100 mb-4\">\n  <h3 id=\"brand-1\" class=\"text-lg font-semibold mb-2 flex",
+              "turn": 2,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 3285.74,
+              "total_ms": 3439.49,
+              "prompt_tokens": 4775,
+              "cached_tokens": 2025,
+              "output_tokens": 60,
+              "response_text": "```typescript\nexport interface SchedulerTask {\n  id: string;\n  priority: number;\n  payload: Record<string, unknown>;\n}\n\nexport interface SchedulerMetrics {\n  activeWorkers: number;\n  queueDepth: number;\n  throughputPerSec: number;",
+              "turn": 3,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 8477.25,
+              "total_ms": 8616.52,
+              "prompt_tokens": 4874,
+              "cached_tokens": 2022,
+              "output_tokens": 60,
+              "response_text": "```html\n<!-- [RELATIONAL ARTIFACT BLUEPRINT: \"Telemetry Suite v2\"] -->\n<div id=\"telemetry-dashboard-2\" class=\"p-6 bg-slate-900 text-cyan-400 font-mono border border-cyan-5",
+              "turn": 4,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 1828.57,
+              "total_ms": 1956.74,
+              "prompt_tokens": 5124,
+              "cached_tokens": 2020,
+              "output_tokens": 60,
+              "response_text": "```mermaid\n%% [SEMANTIC DIAGRAM BLUEPRINT: flowchart TD]\nSubgraphs: ClusterStage2, FailoverMesh2\nEntities: Gateway2, CacheRouter2, WorkerPool2, ShardNode_2_0, ShardNode_2_1, ShardNode",
+              "turn": 5,
+              "edit_ok": null,
+              "matched_contracts": null,
+              "explicit_cache_used": false
+            },
+            {
+              "ttft_ms": 1498.96,
+              "total_ms": 1820.56,
+              "prompt_tokens": 5277,
+              "cached_tokens": 2018,
+              "output_tokens": 103,
+              "response_text": "```typescript\nexport function wireDiagnosticHook(cfg: ShardConfig3): void {\n  const btn = document.getElementById('action-btn-1');\n  if (btn) {\n    btn.addEventListener('click', (evt) => handleActionStep1(evt));\n  }\n  const currentState = (window as any).simulationState1;\n  console.log('Diagnostic hook wired for Shard:', cfg.shardId, 'State:', currentState);\n}\n```",
+              "turn": 6,
+              "edit_ok": true,
+              "matched_contracts": 4,
+              "explicit_cache_used": false
+            }
+          ],
+          "summary_turns_2_to_6": {
+            "total_prompt_tokens": 24499,
+            "total_cached_tokens": 10112,
+            "live_cache_hit_rate_pct": 41.3,
+            "median_ttft_ms": 3285.7,
+            "mean_ttft_ms": 5254.4,
+            "billed_units_alpha_025": 16915.0,
+            "billed_units_alpha_010": 15398.2,
+            "turn6_edit_ok": true,
+            "turn6_contracts_matched": 4
+          }
+        }
+      ],
+      "aggregate": {
+        "mean_prompt_tokens": 24499.0,
+        "mean_cached_tokens": 4719.0,
+        "live_cache_hit_rate_pct": 19.3,
+        "median_ttft_ms": 6825.4,
+        "mean_ttft_ms": 7282.4,
+        "std_ttft_ms": 4907.6,
+        "mean_billed_alpha_025": 20959.8,
+        "mean_billed_alpha_010": 20251.9,
+        "turn6_edit_pass_rate": "3/3",
+        "turn6_contract_recall_pct": 100.0,
+        "relative_billed_cost_pct_alpha_025": 38.4,
+        "relative_billed_cost_pct_alpha_010": 39.1
+      }
+    }
+  }
+}

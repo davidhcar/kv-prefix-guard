@@ -1,0 +1,105 @@
+{
+  "block_sweep": {
+    "16": {
+      "uncompressed_hit_pct": 99.8,
+      "ours_hit_pct": 98.7,
+      "ours_rel_cost_pct": 17.7,
+      "llmlingua_rel_cost_pct": 427.7
+    },
+    "64": {
+      "uncompressed_hit_pct": 99.3,
+      "ours_hit_pct": 94.7,
+      "ours_rel_cost_pct": 20.9,
+      "llmlingua_rel_cost_pct": 403.8
+    },
+    "128": {
+      "uncompressed_hit_pct": 98.6,
+      "ours_hit_pct": 89.8,
+      "ours_rel_cost_pct": 24.3,
+      "llmlingua_rel_cost_pct": 377.9
+    }
+  },
+  "alpha_sweep": {
+    "0.10": {
+      "ours_rel_cost_pct": 20.9,
+      "speedup_vs_uncomp": 4.78,
+      "llmlingua_rel_cost_pct": 403.8,
+      "speedup_vs_llmlingua": 19.3
+    },
+    "0.25": {
+      "ours_rel_cost_pct": 16.1,
+      "speedup_vs_uncomp": 6.21,
+      "llmlingua_rel_cost_pct": 177.1,
+      "speedup_vs_llmlingua": 10.99
+    },
+    "0.50": {
+      "ours_rel_cost_pct": 14.3,
+      "speedup_vs_uncomp": 6.98,
+      "llmlingua_rel_cost_pct": 92.8,
+      "speedup_vs_llmlingua": 6.48
+    }
+  },
+  "beta_sweep": {
+    "1.00": {
+      "ours_rel_cost_pct": 20.9,
+      "speedup_vs_uncomp": 4.78,
+      "llmlingua_rel_cost_pct": 403.8,
+      "speedup_vs_llmlingua": 19.3
+    },
+    "1.25": {
+      "ours_rel_cost_pct": 22.4,
+      "speedup_vs_uncomp": 4.47,
+      "llmlingua_rel_cost_pct": 489.9,
+      "speedup_vs_llmlingua": 21.9
+    }
+  },
+  "horizon_sweep": {
+    "4": {
+      "ours_hit_pct": 87.0,
+      "ours_rel_cost_pct": 38.1,
+      "speedup_vs_uncomp": 2.62
+    },
+    "8": {
+      "ours_hit_pct": 92.5,
+      "ours_rel_cost_pct": 25.9,
+      "speedup_vs_uncomp": 3.86
+    },
+    "12": {
+      "ours_hit_pct": 94.7,
+      "ours_rel_cost_pct": 20.9,
+      "speedup_vs_uncomp": 4.78
+    },
+    "16": {
+      "ours_hit_pct": 96.0,
+      "ours_rel_cost_pct": 18.3,
+      "speedup_vs_uncomp": 5.45
+    }
+  },
+  "component_ablation": {
+    "full_kv_prefix_guard": {
+      "hit_rate_pct": 94.7,
+      "rel_cost_pct": 20.9,
+      "token_reduction_vs_uncomp_pct": 86.6
+    },
+    "wo_canonical_tools": {
+      "hit_rate_pct": 0.0,
+      "rel_cost_pct": 120.2,
+      "token_reduction_vs_uncomp_pct": 86.4
+    },
+    "wo_day_anchor_utc": {
+      "hit_rate_pct": 21.0,
+      "rel_cost_pct": 95.8,
+      "token_reduction_vs_uncomp_pct": 86.6
+    },
+    "wo_two_zone_split": {
+      "hit_rate_pct": 20.9,
+      "rel_cost_pct": 95.7,
+      "token_reduction_vs_uncomp_pct": 86.6
+    },
+    "wo_commit_distillation": {
+      "hit_rate_pct": 99.3,
+      "rel_cost_pct": 100.0,
+      "token_reduction_vs_uncomp_pct": 0.0
+    }
+  }
+}
